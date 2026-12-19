@@ -1,0 +1,27 @@
+# Build outputs & caches
+.gradle/
+.kotlin/
+build/
+**/build/
+target/
+**/target/
+local.properties
+*.apk
+*.aab
+*.exe
+*.dll
+*.so
+*.lib
+*.a
+*.pdb
+
+# Generated JNI native libraries & UniFFI bindings (rebuilt via scripts/build-rust.ps1)
+app/src/main/jniLibs/
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+Thumbs.db

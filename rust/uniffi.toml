@@ -1,0 +1,3 @@
+[bindings.kotlin]
+package_name = "com.rustprint.engine"
+cdylib_name = "photo_engine"
